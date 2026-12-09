@@ -1,0 +1,708 @@
+{
+  "_id": "lKp3K2EQFrXTEWa1",
+  "name": "The Last Delivery: DM Guide",
+  "pages": [
+    {
+      "_id": "RKrAE8NAmDLEyNPG",
+      "name": "Overview",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>The Courier Brigade's Winter Satchel, carrying one gift from each of seven villages to the great spirit atop Mount Arbora, crashes in the Gale Fields the day before the Longest Night. The party has one day to recover the scattered gifts and one night to climb the mountain and deliver them before the Corruption eats the spirit whose meltwater feeds every river on Obojima.</p><p><strong>Party:</strong> four level 14 characters, in danger in every scene. <strong>Length:</strong> two sessions of about 4 hours.</p><p><strong>Hook:</strong> the party are honored guests at Fort Harglo for the Satchel's send-off. @UUID[Compendium.obojima-last-delivery.actors.Actor.V5pwQoYuxxcDzIWk]{Escalante} asks them to escort it, or calls them in when its flare goes up.</p><p><strong>Canon vs homebrew:</strong> regions, the Courier Brigade, Escalante, Fort Harglo, the Fish Head Coven's domain, the Crawling Canopy, Uluwa, Hakumon's Ramen Shop and the Corruption are from the setting. The Snow-Mother, Sable Marr, Pim, the witches' names and the Longest Night rite are homebrew.</p><table><thead><tr><th>Part</th><th>Scene</th><th>Type</th><th>Time</th></tr></thead><tbody><tr><td>Session 1</td><td>1. The Fallen Star</td><td>Fight: howlers and Sable</td><td>50 min</td></tr><tr><td>Session 1</td><td>2–4. Pick two of three sites</td><td>Exploration, social, fights</td><td>2 × 60 min</td></tr><tr><td>Session 1</td><td>5. Night camp</td><td>Roleplay, long rest, cliffhanger</td><td>20 min</td></tr><tr><td>Session 2</td><td>1. The White Stair</td><td>Skill challenge, then the drake</td><td>60 min</td></tr><tr><td>Session 2</td><td>2. Uluwa, the Spirit Market</td><td>Trading, then Sable's raid</td><td>60 min</td></tr><tr><td>Session 2</td><td>3. The Summit Shrine</td><td>Two-stage finale</td><td>90 min</td></tr><tr><td>Session 2</td><td>4. Christmas Dawn</td><td>Epilogue</td><td>15 min</td></tr></tbody></table>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "dnd5e",
+        "systemVersion": "6.0.6",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "_id": "Shv0T9M0TbpNA5Fh",
+      "name": "The Truth Behind It",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>The crash was no accident. The Corruption wants the offering to fail, because a fallen mountain spirit would send black meltwater down every river in spring.</p><ul><li><strong>The Longest Night rite (homebrew).</strong> Every winter, seven villages each send one gift to Oyuki, the Snow-Mother. She keeps the snowpack clean so the spring melt runs clear. The gifts renew her.</li><li><strong>The Snow-Mother</strong> (@UUID[Compendium.obojima-last-delivery.actors.Actor.cjmkTxekiPjwo5Mf]{Hollowed Snow-Mother}). A gargantuan white elk with icicle antlers. The Corruption has crept up the mountain's watercourses into her heart-shrine.</li><li><strong>@UUID[Compendium.obojima-last-delivery.actors.Actor.8DrkM1H0VzdbWdYO]{Sable Marr}, the Hollow Courier.</strong> The Brigade's finest rider, lost carrying medicine into Polewater. Now corrupted, she senses every Satchel parcel within a mile. \"Every gift returned to sender.\"</li><li><strong>@UUID[Compendium.obojima-last-delivery.actors.Actor.fZsBJAu1dj94t7ZG]{Pim Okuda}.</strong> The young courier who flew the Satchel. Sable was his captain.</li><li><strong>Stakes.</strong> If Oyuki falls, the spring melt carries the Corruption to every village.</li><li><strong>Redemption.</strong> Drop Sable with a nonlethal blow, then play the Polewater flute or purify the Snow-Mother while she lives.</li></ul>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "dnd5e",
+        "systemVersion": "6.0.6",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "_id": "bvae1lK2mUXESURe",
+      "name": "Core Mechanics: The Gifts",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>The courier's oath is that you never open the mail. Each gift holds a one-use boon; every gift opened is one fewer at the summit.</p><ul><li><strong>Opening:</strong> an action unless the gift says otherwise. The boon happens and the gift is spent.</li><li><strong>Delivering:</strong> in either stage of the finale, a creature within 5 ft of the boss (the Snow-Mother in stage 1, the Long Dark in stage 2) or the shrine (30 ft after speaking her true name) presents an unopened gift as an action: 30 Purification damage to the boss (can't be reduced) and it loses one Legendary Resistance. The Polewater flute counts as two (60).</li><li><strong>Ending tiers</strong> (gifts delivered across both stages, flute = 2): <strong>6+</strong> fully restored and each character gets the Snow-Mother's Blessing; <strong>3–5</strong> she survives but sleeps, winter lasts an extra month; <strong>0–2</strong> she fades, a spirit-calf is born, the spring rivers run gray.</li><li><strong>Snow-Mother's Blessing</strong> (charm): once, when you would drop to 0 HP, drop to 1 instead and gain resistance to all damage until the end of your next turn.</li><li>Tell the players about the oath and that gifts matter at the summit. Don't tell them the numbers.</li></ul>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "dnd5e",
+        "systemVersion": "6.0.6",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "_id": "8lyUA7n7aEfLbvyo",
+      "name": "Core Mechanics: Taint, Clock, Rests",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h3>Taint</h3><ul><li>Taint is exhaustion (2024 rules) caused by the Corruption. Track it with the sheet's exhaustion pips.</li><li><strong>[Ink]</strong> attacks and effects force the listed Constitution save; failure = 1 Taint. At most 1 Taint per creature per round. Each [Ink] attack has an <em>Ink Save</em> activity on the creature sheet.</li><li>A long rest does <strong>not</strong> remove Taint. <em>Greater restoration</em> removes 1, a bowl at Hakumon's removes 1, the Polewater flute removes all.</li><li>At 6 levels a character is <strong>Hollowed</strong>, not dead: an NPC under the Corruption until the Snow-Mother is purified or the flute is played near them.</li></ul><h3>The clock</h3><table><thead><tr><th>Activity</th><th>Time cost</th></tr></thead><tbody><tr><td>Session 1 daylight after the crash</td><td>10 hours (dusk at hour 10)</td></tr><tr><td>Travel between sites, Fort Harglo or Hakumon's</td><td>2 hours</td></tr><tr><td>Clearing a site</td><td>2 hours</td></tr><tr><td>Session 2: camp to the rite at midnight</td><td>17 hours</td></tr><tr><td>Camp to the Graysteps</td><td>3 hours</td></tr><tr><td>The White Stair</td><td>6 hours + 1 per failed round</td></tr><tr><td>Uluwa</td><td>2 hours (+1 for a spirit rest)</td></tr><tr><td>Uluwa to the summit</td><td>2 hours</td></tr></tbody></table><ul><li>Two sites fit in daylight. A third means riding at night: night ambush, and Day 2 starts 2 hours late.</li><li>Gifts left behind are collected by Sable; beating her gets them back.</li><li>Arriving after midnight: the Snow-Mother and the Long Dark each start with one extra Legendary Resistance.</li></ul><h3>Rests and the danger dial</h3><ul><li>One long rest, at the night camp. Short rests where the story allows. Uluwa sells a spirit rest (long rest in 1 hour) for one gift.</li><li>Too easy: add 1–2 howlers, +1 Legendary Resistance on bosses, or bring Sable in early.</li><li>Going badly: remove minions, send Escalante's rescue unit, or have Sable grab a gift and retreat.</li></ul>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "dnd5e",
+        "systemVersion": "6.0.6",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "_id": "NcpEKwrAlm4OfgDX",
+      "name": "The Seven Gifts",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<table><thead><tr><th>Gift</th><th>From</th><th>Where it is</th></tr></thead><tbody><tr><td>@UUID[Compendium.obojima-last-delivery.items.Item.7rypJRf0TynwtzVz]{Bell of the First Hour}</td><td>Yatamon</td><td>In Pim's hands at the crash</td></tr><tr><td>@UUID[Compendium.obojima-last-delivery.items.Item.C3FicXAzksOS4rqP]{Wind-Up Tin Heron}</td><td>Toggle</td><td>Stolen by Sable at the crash</td></tr><tr><td>@UUID[Compendium.obojima-last-delivery.items.Item.NdrQ9bagE4H2QHAD]{Summer-in-a-Jar}</td><td>Okiri Village</td><td>Crawling Canopy</td></tr><tr><td>@UUID[Compendium.obojima-last-delivery.items.Item.AVbfTrwNHr5kRQez]{Sleep-Moss Pillow}</td><td>Matango Village</td><td>Crawling Canopy</td></tr><tr><td>@UUID[Compendium.obojima-last-delivery.items.Item.O4weWscgmMQi7ZVd]{First-Tide Salt}</td><td>Tidewater</td><td>Fish Head Coven</td></tr><tr><td>@UUID[Compendium.obojima-last-delivery.items.Item.q9cHxgioDrS2vYSV]{The Wish Kite}</td><td>Sky Kite Valley</td><td>Fish Head Coven</td></tr><tr><td>@UUID[Compendium.obojima-last-delivery.items.Item.HPa6NPEOipEYm2eB]{The Last Eel-Bone Flute}</td><td>Polewater Village</td><td>The Ink Line (counts as two)</td></tr></tbody></table><p>Drag a gift onto a character when it's found. Each item has an <em>Open</em> activity for its boon and a <em>Deliver</em> activity that rolls its Purification damage in the finale.</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "dnd5e",
+        "systemVersion": "6.0.6",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "_id": "WpDrhkFAYyjCNGgJ",
+      "name": "S1 Scene 1: The Fallen Star",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><strong>Setup.</strong> Before dawn at Fort Harglo the garrison sees Pim off with the Satchel. An hour later a red Brigade flare goes up over the tall grass, then turns black. Escalante lends the party striders.</p><blockquote class=\"fvtt narrative\"><p><em>The grass here is taller than a rider and silver with frost. In the middle of a flattened circle lies a strider on its side, and beneath it a boy in a courier's red coat, both hands locked around a little silver bell. Torn oilcloth flutters everywhere. Something white moves through the grass, low and fast, and then you hear the howling.</em></p></blockquote><p><strong>Encounter:</strong> 5 × @UUID[Compendium.obojima-last-delivery.actors.Actor.6bodkz0ALiEq5t0w]{Inkfrost Howler} in round 1; @UUID[Compendium.obojima-last-delivery.actors.Actor.8DrkM1H0VzdbWdYO]{Sable Marr} on her @UUID[Compendium.obojima-last-delivery.actors.Actor.pXZmvvubCVtHHBlg]{Hollow Strider} in round 2.</p><ul><li>Tall grass lightly obscures within 30 ft, heavily beyond. Snow squall from round 3: disadvantage on ranged attacks beyond 60 ft.</li><li>Pim is pinned with 12 HP. The howlers go for him first.</li><li>Sable grabs the Wind-Up Tin Heron on her first turn, then tries for the bell. She retreats once she holds a gift and it's round 4, or below 110 HP.</li><li>Afterwards Pim says: his old captain Sable knocked him down. Two parcels landed in a forest that was moving across the fields, two flew toward the witch lights in the reeds, one fell into the river toward Polewater.</li></ul><p>Hand out the sketch map from the Player Handouts journal. Roll on @UUID[Compendium.obojima-last-delivery.tables.RollTable.3Idf7sHTxcWR8pPG]{Gale Fields Complications} when they travel.</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "dnd5e",
+        "systemVersion": "6.0.6",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "_id": "UdfPZz7E7l7VQ4d5",
+      "name": "S1 Scene 2: The Crawling Canopy",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><strong>Setup.</strong> The Crawling Canopy keeps lost things. Today it lurches, sick, weeping black sap: the Corruption has a root in its heart.</p><ul><li><strong>Getting in:</strong> skill challenge, 3 successes before 3 failures (Survival, Nature, Perception, <em>find the path</em>, <em>speak with plants</em>). Each failure costs 1 hour or triggers a Root Grasp.</li><li><strong>The heart:</strong> a clearing around an ancient tree whose roots hold umbrellas, lanterns, a child's shoe, and two glowing gifts (Summer-in-a-Jar, Sleep-Moss Pillow).</li><li><strong>Encounter:</strong> @UUID[Compendium.obojima-last-delivery.actors.Actor.J2gGvqBw79t5Ees4]{Canopy Heart}; 2 × @UUID[Compendium.obojima-last-delivery.actors.Actor.6bodkz0ALiEq5t0w]{Inkfrost Howler} join in round 2.</li><li><strong>Non-lethal win:</strong> below half HP, lance the black sap (DC 18 Medicine or Nature as an action, or 30+ radiant in one turn). The fight with the Heart ends.</li><li><strong>Reward:</strong> if cleansed, the Canopy carries them 2 hours toward their next stop.</li></ul>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "dnd5e",
+        "systemVersion": "6.0.6",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "_id": "dzZ1FPOTwmJzPTUm",
+      "name": "S1 Scene 3: The Fish Head Coven",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><strong>Setup.</strong> A reed-ringed pond, a stilt hut with an enormous fish head for a roof, and three witches: @UUID[Compendium.obojima-last-delivery.actors.Actor.clmtg8kNh0HDodmf]{Mother Gillet}, @UUID[Compendium.obojima-last-delivery.actors.Actor.1zZfv3AF7BXCy7se]{Auntie Brine}, @UUID[Compendium.obojima-last-delivery.actors.Actor.6qj6ApTXH8jkAJiH]{Little Scale}. They hold the First-Tide Salt and the Wish Kite.</p><ul><li><strong>The price</strong> (pick one): open a gift in front of them; bring them a vial of Sable's black ichor later; or give up a name for a year (disadvantage on Charisma checks with strangers until returned).</li><li><strong>The dinner:</strong> whoever bargains eats. DC 17 Constitution save or speak only in questions for the rest of the session.</li><li><strong>The deal is honored:</strong> @UUID[Compendium.obojima-last-delivery.actors.Actor.clmtg8kNh0HDodmf]{Mother Gillet} hands over the salt and the kite.</li><li><strong>The betrayal:</strong> Little Scale is secretly Hollowed and feeding Sable information; the \"open a gift\" price was her idea. As the party leaves, or the moment a gift is opened in the hut, her mask cracks to show black, oily gills and she attacks. Foreshadow: she never eats the soup and keeps asking which villages the gifts came from.</li><li><strong>Encounter:</strong> @UUID[Compendium.obojima-last-delivery.actors.Actor.PJWD21sfe8MxrAKT]{Little Scale (Corrupted)} and 3 × @UUID[Compendium.obojima-last-delivery.actors.Actor.MihyF3C2j4DZQFje]{Hollowed Spirit} from the pond. On her first turn she seizes @UUID[Compendium.obojima-last-delivery.actors.Actor.1zZfv3AF7BXCy7se]{Auntie Brine}, who fights for her until reduced to 93 HP or freed (an action and a DC 17 Arcana or Religion check, or <em>lesser restoration</em>); then Brine turns on her. Mother Gillet shields the hut and doesn't fight.</li><li><strong>Stolen coven magic:</strong> with the bond broken, Little Scale casts all three Coven Spells herself, once each.</li><li><strong>After:</strong> Mother Gillet gives the real fish-scale charm (hides one parcel from Sable) and warns that the black rider has eyes among the Corrupted. A nonlethal blow plus the flute or <em>greater restoration</em> frees Little Scale.</li><li><strong>If the party picks a fight from the start:</strong> all three witches plus Little Scale's 3 spirits.</li></ul>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 700000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "dnd5e",
+        "systemVersion": "6.0.6",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "_id": "6yw0WDJ0D1QOIQay",
+      "name": "S1 Scene 4: The Ink Line",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><strong>Setup.</strong> Polewater is a stilt village half-drowned in black water. The flute is caught on a sunken roof beside Sable's own Brigade medicine satchel, full of unsent letters to Pim (see handouts).</p><ul><li><strong>Hazard:</strong> a creature that starts its turn in the black water makes a DC 16 Constitution save [Ink].</li><li><strong>Encounter:</strong> @UUID[Compendium.obojima-last-delivery.actors.Actor.6Kayyr4mA4AS3n8v]{Black Eel of Polewater}; 4 × @UUID[Compendium.obojima-last-delivery.actors.Actor.MihyF3C2j4DZQFje]{Hollowed Spirit} rise in round 2. Rooftops, rope bridges and debris give footing.</li><li><strong>After:</strong> Hakumon's Ramen Shop is close. A bowl removes 1 Taint.</li></ul>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 800000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "dnd5e",
+        "systemVersion": "6.0.6",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "_id": "Tu6b9BLzPGcXzELO",
+      "name": "S1 Scene 5: The Night Camp",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<ul><li>Camp at Hakumon's (if they went to Polewater) or Fort Harglo. The one long rest.</li><li><strong>Night ambush</strong> (only if they rode after dusk): @UUID[Compendium.obojima-last-delivery.actors.Actor.8DrkM1H0VzdbWdYO]{Sable Marr} and 3 × @UUID[Compendium.obojima-last-delivery.actors.Actor.6bodkz0ALiEq5t0w]{Inkfrost Howler} for 3 rounds, then she grabs a gift and flees.</li><li><strong>Pim's confession:</strong> Sable trained him and taught him the oath. He asks the party to save her.</li><li><strong>Cliffhanger:</strong> the glow at Mount Arbora's peak flickers and goes dark for a heartbeat. Black lines crawl up the mountain like veins. End the session.</li></ul>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 900000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "dnd5e",
+        "systemVersion": "6.0.6",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "_id": "50aFYksjACSkEmBZ",
+      "name": "S2 Scene 1: The White Stair",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><strong>Setup.</strong> From the Graysteps, an old carved stair winds up into a rising blizzard, black veins running alongside it in the ice.</p><ul><li><strong>Ascent:</strong> 3 rounds, DC 18, each character picks an approach; a round succeeds if half the party succeeds. Failure: +1 hour and DC 16 Constitution save vs 1 exhaustion (not Taint). Roll on @UUID[Compendium.obojima-last-delivery.tables.RollTable.pjRjGEGoI9BBDjuG]{White Stair Hazards} each round for colour.</li><li>The Wish Kite lets them fly past one round.</li></ul><p><strong>The Shelf:</strong> a wide ledge, a 300-ft drop, an ice bridge. @UUID[Compendium.obojima-last-delivery.actors.Actor.5FsOdefib0fh7u6F]{Hoarfrost Drake} and 2 × @UUID[Compendium.obojima-last-delivery.actors.Actor.6bodkz0ALiEq5t0w]{Inkfrost Howler}.</p><ul><li><strong>Avalanche:</strong> once, initiative 20 in round 3, a 60-ft-wide strip: DC 18 Dex, 33 (6d10) bludgeoning and pushed 20 ft toward the edge; fail by 5+ also buried and Restrained (escape DC 18).</li><li><strong>The edge:</strong> pushed off = 300-ft fall unless flying or a DC 18 Athletics/Acrobatics reaction.</li><li><strong>When the drake dies,</strong> a frost-white serpent spirit thanks them and tells them gifts have always been laid at a shrine at the summit.</li></ul>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 1000000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "dnd5e",
+        "systemVersion": "6.0.6",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "_id": "6mwWrss4oFJxOsp0",
+      "name": "S2 Scene 2: Uluwa, the Spirit Market",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><strong>Setup.</strong> At dusk, Uluwa is lit with thousands of paper lanterns. On the Longest Night, by custom, nothing is sold, only exchanged as gifts.</p><blockquote class=\"fvtt narrative\"><p><em>Lanterns bob between the stalls without strings. A kettle on bird legs is pouring tea for a family of snow foxes. Somewhere a bell is ringing in a rhythm that sounds almost like laughter, and for the first time in two days, nothing is trying to kill you.</em></p></blockquote><table><thead><tr><th>Merchant</th><th>Offers</th><th>Price</th></tr></thead><tbody><tr><td>Grandfather Kettle</td><td>Kettle Tea: regain 4d10 + 20 HP (one cup each)</td><td>A true story about a winter you remember, told aloud</td></tr><tr><td>The Lantern Moth Sisters</td><td>Spirit rest: a long rest in 1 hour</td><td>One gift</td></tr><tr><td>Mr. Nine-Umbrellas</td><td>The Snow-Mother's true name: Oyuki-of-the-First-Snow</td><td>A secret nobody else at the table knows</td></tr><tr><td>The Snow Fox Grandmother</td><td>Potion of Fire Breath or a scroll of <em>greater restoration</em></td><td>Something carried since before the adventure</td></tr></tbody></table><p>Colour: @UUID[Compendium.obojima-last-delivery.tables.RollTable.z7VLOWePryhuKbRj]{Uluwa Oddities}. <strong>True name:</strong> speaking it (bonus action) lets a character deliver gifts from 30 ft until the end of their turn.</p><p><strong>Sable's raid:</strong> @UUID[Compendium.obojima-last-delivery.actors.Actor.8DrkM1H0VzdbWdYO]{Sable Marr} on her @UUID[Compendium.obojima-last-delivery.actors.Actor.pXZmvvubCVtHHBlg]{Hollow Strider} with 6 × @UUID[Compendium.obojima-last-delivery.actors.Actor.MihyF3C2j4DZQFje]{Hollowed Spirit}. She carries the Tin Heron and any skipped gifts.</p><ul><li>Stalls give half cover. Cut lantern lines: DC 15 Dex, 10 (3d6) fire. Fleeing spirits block movement.</li><li>She takes one more gift then heads for the summit, retreating at 50 HP or fewer.</li><li>Dropped nonlethally here: captive, gifts recovered; freed later by the flute or the purification.</li></ul>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 1100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "dnd5e",
+        "systemVersion": "6.0.6",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "_id": "xYbk2GlzuARspSkQ",
+      "name": "S2 Scene 3: The Summit Shrine",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><strong>Setup.</strong> A plateau of wind-scoured ice ringed by drops. A gate of blue ice over a stone shrine with a hollow where gifts have been laid for centuries. At midnight the Snow-Mother walks out of the blizzard.</p><blockquote class=\"fvtt narrative\"><p><em>She is the size of a temple: an elk made of snowfall, antlers like frozen waterfalls. But oil runs down her flanks in black streaks, and where she steps the snow turns gray. She looks at the satchel you carry, and the sound she makes is grief. Then she lowers her antlers.</em></p></blockquote><p><strong>Encounter, in two stages:</strong> stage 1 is the @UUID[Compendium.obojima-last-delivery.actors.Actor.cjmkTxekiPjwo5Mf]{Hollowed Snow-Mother} (plus @UUID[Compendium.obojima-last-delivery.actors.Actor.8DrkM1H0VzdbWdYO]{Sable Marr} if still free); stage 2 is the @UUID[Compendium.obojima-last-delivery.actors.Actor.6TV6UHAIdHFROxGE]{Long Dark}, the Corruption itself, torn out of her.</p><ul><li><strong>Stage 1:</strong> the Snow-Mother fights as written; Whiteout and Black Ice lair actions on initiative 20. Delivered gifts deal Purification damage to her.</li><li><strong>The tear:</strong> at 0 HP she doesn't die. Black oil pours from her wounds and stands up as the Long Dark, which rolls initiative and acts from the next round.</li><li><strong>Stage 2:</strong> gifts still work against the Long Dark. It raises @UUID[Compendium.obojima-last-delivery.actors.Actor.MihyF3C2j4DZQFje]{Hollowed Spirit}s as a bonus action (max 2).</li><li><strong>The Snow-Mother in stage 2</strong> (gifts so far, flute = 2): <strong>6+</strong> she rises; on initiative 20 she makes one Antler Gore against the Long Dark or gives a creature 20 temp HP. <strong>3–5</strong> she lies stunned with 100 HP; if the Long Dark deals her 50, she fades and the ending drops a tier. <strong>0–2</strong> she's fading; the Long Dark can Drain the Mother.</li><li><strong>Delivering gifts:</strong> name the village, light floods through the black, the boss staggers.</li><li><strong>Sable:</strong> guards the shrine and Snatches gifts; hesitates for one round when the Long Dark tears free. The flute, or destroying the Long Dark while she lives, frees her.</li><li><strong>At 0 HP</strong> the Long Dark breaks into black snow that melts clean. The ending tier counts every gift delivered across both stages.</li></ul>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 1200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "dnd5e",
+        "systemVersion": "6.0.6",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "_id": "kQabqGtcmemfQW8s",
+      "name": "S2 Scene 4: Christmas Dawn",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>The sun rises on the longest night's end. Play the tier the party earned, then:</p><ul><li>Pim and Sable, if she was saved, sit in the snow and read her unsent letters.</li><li>Escalante makes the party honorary Couriers of the Longest Night: a pin and a free delivery anywhere on Obojima, forever.</li><li>Final image: the first meltwater stream trickling down from the summit. Clear, or gray.</li></ul>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 1300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "dnd5e",
+        "systemVersion": "6.0.6",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "_id": "T5mWiybT6nd63lEm",
+      "name": "NPCs",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<table><thead><tr><th>NPC</th><th>Wants</th><th>How to play</th></tr></thead><tbody><tr><td>@UUID[Compendium.obojima-last-delivery.actors.Actor.V5pwQoYuxxcDzIWk]{Escalante} (canon)</td><td>The Satchel delivered, no couriers lost</td><td>Clipped, formal, quotes the code. Quietly devastated about Sable.</td></tr><tr><td>@UUID[Compendium.obojima-last-delivery.actors.Actor.fZsBJAu1dj94t7ZG]{Pim Okuda}</td><td>To finish the run and save his captain</td><td>Stubborn, bandaged. \"Captain Marr\" with a catch in his voice.</td></tr><tr><td>@UUID[Compendium.obojima-last-delivery.actors.Actor.8DrkM1H0VzdbWdYO]{Sable Marr}</td><td>(Corruption) every gift returned. (Sable) someone to finish her route</td><td>Delivery terms; hesitates when Pim is in sight.</td></tr><tr><td>@UUID[Compendium.obojima-last-delivery.actors.Actor.clmtg8kNh0HDodmf]{Mother Gillet}, @UUID[Compendium.obojima-last-delivery.actors.Actor.1zZfv3AF7BXCy7se]{Auntie Brine}, @UUID[Compendium.obojima-last-delivery.actors.Actor.6qj6ApTXH8jkAJiH]{Little Scale}</td><td>A good bargain and a broken oath</td><td>Finish each other's sentences; argue about recipes mid-threat. Little Scale is secretly Hollowed.</td></tr><tr><td>@UUID[Compendium.obojima-last-delivery.actors.Actor.J2gGvqBw79t5Ees4]{Canopy Heart}</td><td>The black sap out of its roots</td><td>Rustles and creaks; gives a lost thing as thanks.</td></tr><tr><td>Hakumon (canon shop)</td><td>To keep feeding refugees</td><td>Unflappable. Eat first, talk later.</td></tr><tr><td>Uluwa merchants</td><td>Gifts given in the spirit of the night</td><td>Whimsical, warm, a little unsettling.</td></tr><tr><td>@UUID[Compendium.obojima-last-delivery.actors.Actor.cjmkTxekiPjwo5Mf]{Hollowed Snow-Mother}</td><td>Clean rivers; freedom from the Corruption</td><td>Silent grief; telepathic images of snow and water.</td></tr></tbody></table>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 1400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "dnd5e",
+        "systemVersion": "6.0.6",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "_id": "SOjGasXpTJ4XkCpG",
+      "name": "Encounter Budget",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>2024 budgets for four level 14 characters: Low 11,600 XP, Moderate 19,600 XP, High 24,800 XP.</p><table><thead><tr><th>Encounter</th><th>Creatures</th><th>XP</th><th>Rating</th></tr></thead><tbody><tr><td>The Fallen Star</td><td>5 howlers, Sable + strider</td><td>26,300</td><td>High (Sable leaves early)</td></tr><tr><td>Crawling Canopy</td><td>Canopy Heart, 2 howlers</td><td>18,800</td><td>Moderate + regeneration</td></tr><tr><td>Coven betrayal</td><td>Little Scale (Corrupted), Auntie Brine (seized), 3 spirits</td><td>16,400</td><td>Moderate + coven spells</td></tr><tr><td>The Ink Line</td><td>Black Eel, 4 spirits</td><td>19,400</td><td>Moderate + hazard</td></tr><tr><td>Night ambush</td><td>Sable + strider, 3 howlers</td><td>20,500</td><td>Moderate–High, 3 rounds</td></tr><tr><td>The Shelf</td><td>Hoarfrost Drake, 2 howlers</td><td>17,300</td><td>Moderate + avalanche</td></tr><tr><td>Uluwa raid</td><td>Sable + strider, 6 spirits</td><td>18,400</td><td>Moderate + bystanders</td></tr><tr><td>Summit, stage 1</td><td>Snow-Mother (+ Sable)</td><td>33,000–44,800</td><td>Above High</td></tr><tr><td>Summit, stage 2</td><td>Long Dark, up to 2 spirits</td><td>22,200</td><td>High, on top of stage 1</td></tr></tbody></table><p>Tuned for the party rules (rolled stats, multiclassing, 10,000 gp): a 5th howler in the opening, a 4th spirit at Polewater, and a two-stage finale (about 590 boss HP instead of 435). Checked against the finished party (about 115 damage a round): the Snow-Mother has 2 legendary actions and the Long Dark raises at most 2 spirits.</p><p>Session 2 has no long rest: 90,900–102,700 XP, about two and a half times a classic level 14 day. Each delivered gift cuts 30 HP off whichever stage it's used on. Use the first fight as your gauge.</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 1500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "dnd5e",
+        "systemVersion": "6.0.6",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "_id": "a7vuAEfXRuWD9En7",
+      "name": "Corrupted Template",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Apply to any SRD monster:</p><ul><li>Its type gains the Corrupted tag; resistance to necrotic damage.</li><li>Hit points +25%.</li><li><strong>Ink Touch:</strong> one attack becomes [Ink] at the monster's highest save DC.</li><li><strong>Death Burst:</strong> on death, a 20-ft Emanation; each creature makes the [Ink] save.</li><li>CR +1.</li></ul>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 1600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "dnd5e",
+        "systemVersion": "6.0.6",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "_id": "OGvWhbaapNEJHGY7",
+      "name": "Credits",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><strong>The Last Delivery of the Year</strong>: an unofficial fan two-shot for <em>Obojima: Tales from the Tall Grass</em>. Obojima and its setting names belong to their creators; this module contains no text from the book. Homebrew content written for a private Christmas game.</p><p>The Hoarfrost Drake is adapted from the Adult White Dragon in the System Reference Document 5.2 by Wizards of the Coast LLC, licensed under CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode).</p><p>Icons are Foundry VTT core icons.</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 1700000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "dnd5e",
+        "systemVersion": "6.0.6",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.0.6",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "categories": []
+}

@@ -1,0 +1,216 @@
+{
+  "_id": "nEbPK3mAWl1SHMvs",
+  "name": "The Last Delivery: Player Handouts",
+  "pages": [
+    {
+      "_id": "lmenVIDYKByq1asy",
+      "name": "Pim's Sketch Map",
+      "type": "image",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "Pim's sketch map of the Gale Fields, drawn on the back of a delivery slip."
+      },
+      "text": {
+        "format": 1,
+        "content": "",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/obojima-last-delivery/assets/pims-sketch-map.svg",
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "dnd5e",
+        "systemVersion": "6.0.6",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "_id": "IBj6a76DDEG3iFI6",
+      "name": "The Courier's Oath",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><strong>Deliverance through delivery.</strong></p><p>The mail goes through. The mail is never opened. The mail is signed for by the one it was meant for, and no one else.</p><p>The Winter Satchel carries one gift from each of seven villages to the Snow-Mother on the Longest Night. This year, you carry it.</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "dnd5e",
+        "systemVersion": "6.0.6",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "_id": "aWZIgxzNxFHm7Ecb",
+      "name": "Gift Tags",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Seven tags, written in seven hands, tied with red Brigade string:</p><ul><li><strong>Yatamon</strong>: \"To ring in the year's first hour.\"</li><li><strong>Toggle</strong>: \"Wind gently. Do not overwind. (We mean it.)\"</li><li><strong>Okiri Village</strong>: \"A little summer, for the long dark.\"</li><li><strong>Matango Village</strong>: \"For when even spirits need a nap.\"</li><li><strong>Tidewater</strong>: \"From the first tide, with the sea's respect.\"</li><li><strong>Sky Kite Valley</strong>: \"Every wish we had this year. Fly them high.\"</li><li><strong>Polewater Village</strong>: \"It's all we have left. Please make it count.\"</li></ul>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "dnd5e",
+        "systemVersion": "6.0.6",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "_id": "f7m1ts8a39jnjtgb",
+      "name": "The Longest Night Clock",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h3>Day 1: The Gale Fields (10 hours of daylight)</h3><p>☐☐☐☐☐☐☐☐☐☐ Each site costs 2 hours of travel and 2 hours on site.</p><h3>Day 2: Mount Arbora (17 hours until midnight)</h3><p>☐☐☐ Camp to the Graysteps</p><p>☐☐☐☐☐☐ The White Stair (+1 per setback)</p><p>☐☐ Uluwa</p><p>☐☐ Uluwa to the summit</p><p>☐☐☐☐ Spare hours before midnight</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "dnd5e",
+        "systemVersion": "6.0.6",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "_id": "FB3uBy0oR3a1R3po",
+      "name": "Sable's Unsent Letters",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><em>First letter, dated three weeks before Polewater fell:</em></p><p>Pim, you rode the Gale Fields loop in under a day. Escalante pretended not to be impressed and then bought the whole hall dumplings. Don't let it go to your head. Check your strider's left foot; she favours it in the cold.</p><p><em>Second letter, never sealed:</em></p><p>Polewater asked for medicine and the water has gone black. I'm taking the run myself. If this reaches you before I do, you have the Winter Satchel this year. You're ready. Remember the oath, and remember the part nobody says out loud: the mail matters because the people waiting for it do.</p><p><em>Third letter, the handwriting shaking:</em></p><p>It's in the water and it's in my hands. It keeps telling me every gift should go back where it came from. If you see me, Pim, don't let me take the Satchel. Finish the route. — S.</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "dnd5e",
+        "systemVersion": "6.0.6",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    }
+  ],
+  "folder": null,
+  "sort": 100000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "dnd5e",
+    "systemVersion": "6.0.6",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "categories": []
+}

@@ -1,0 +1,86 @@
+{
+  "id": "obojima-last-delivery",
+  "title": "The Last Delivery of the Year (Obojima Christmas Two-Shot)",
+  "description": "An unofficial level 14 two-session Christmas adventure for Obojima: Tales from the Tall Grass. Creatures, gifts, DM guide, handouts and roll tables for dnd5e.",
+  "version": "1.2.1",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14.369"
+  },
+  "authors": [
+    {
+      "name": "Tyler"
+    }
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "dnd5e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "6.0.0"
+        }
+      }
+    ]
+  },
+  "packs": [
+    {
+      "name": "actors",
+      "label": "Last Delivery: Creatures & NPCs",
+      "path": "packs/actors",
+      "type": "Actor",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "items",
+      "label": "Last Delivery: The Seven Gifts",
+      "path": "packs/items",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "journal",
+      "label": "Last Delivery: Journals",
+      "path": "packs/journal",
+      "type": "JournalEntry",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "tables",
+      "label": "Last Delivery: Roll Tables",
+      "path": "packs/tables",
+      "type": "RollTable",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "The Last Delivery",
+      "sorting": "m",
+      "color": "#3BB3A8",
+      "packs": [
+        "journal",
+        "actors",
+        "items",
+        "tables"
+      ]
+    }
+  ],
+  "url": "https://github.com/MrGrumpyGillz/obojima_the_last_delivery",
+  "manifest": "https://raw.githubusercontent.com/MrGrumpyGillz/obojima_the_last_delivery/main/module.json",
+  "download": "https://raw.githubusercontent.com/MrGrumpyGillz/obojima_the_last_delivery/main/dist/obojima-last-delivery.zip"
+}
